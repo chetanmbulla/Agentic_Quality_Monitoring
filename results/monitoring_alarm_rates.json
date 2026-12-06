@@ -1,0 +1,7 @@
+{
+  "train_alarm_rate_good": 0.02453385672227674,
+  "test_alarm_rate_good": 0.23198198198198197,
+  "test_alarm_rate_fail": 0.3076923076923077,
+  "pcs": 125,
+  "n_sensors_used": 444
+}

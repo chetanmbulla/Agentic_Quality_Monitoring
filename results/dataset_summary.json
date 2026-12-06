@@ -1,0 +1,14 @@
+{
+  "secom": {
+    "n": 1567,
+    "features": 590,
+    "failures": 104,
+    "failure_rate": 0.06636885768985322
+  },
+  "ai4i": {
+    "n": 10000,
+    "features": 10,
+    "failures": 339,
+    "failure_rate": 0.0339
+  }
+}

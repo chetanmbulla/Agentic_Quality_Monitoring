@@ -1,0 +1,16 @@
+secom,ai4i
+MON_SPE,RotSpeed
+S059,ToolWear
+S460,TempGap
+S121,MON_T2
+S562,Torque
+S129,MON_ISO
+S115,Power
+S341,AirTemp
+S010,MON_SPE
+MON_T2,ProcTemp
+S279,Type_L
+S033,Type_H
+S096,Type_M
+S102,
+S477,

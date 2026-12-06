@@ -1,0 +1,108 @@
+{
+  "secom": {
+    "local": {
+      "lot": 1328,
+      "action": "INSPECT",
+      "risk": 0.35081830620765686,
+      "uncertainty": 0.09660137444734573,
+      "drivers": [
+        {
+          "feature": "S059",
+          "shap": -1.7615846395492554,
+          "z": -0.652226434185871,
+          "effect": "lowers",
+          "level": "low"
+        },
+        {
+          "feature": "MON_SPE",
+          "shap": 1.7184473276138306,
+          "z": 0.6694871853185094,
+          "effect": "raises",
+          "level": "high"
+        },
+        {
+          "feature": "S486",
+          "shap": -0.1562245488166809,
+          "z": -1.102516854735694,
+          "effect": "lowers",
+          "level": "low"
+        },
+        {
+          "feature": "S460",
+          "shap": 0.15501266717910767,
+          "z": 0.0634365183637637,
+          "effect": "raises",
+          "level": "high"
+        },
+        {
+          "feature": "S280",
+          "shap": -0.10410912334918976,
+          "z": 0.9510306526161744,
+          "effect": "lowers",
+          "level": "high"
+        }
+      ],
+      "text": "Lot 1328: action INSPECT. Estimated defect risk 0.35 (+/- 0.10). Main drivers: S059 is low (z=-0.7) and lowers risk (-1.76 log-odds); MON_SPE is high (z=+0.7) and raises risk (+1.72 log-odds); S486 is low (z=-1.1) and lowers risk (-0.16 log-odds); S460 is high (z=+0.1) and raises risk (+0.16 log-odds); S280 is high (z=+1.0) and lowers risk (-0.10 log-odds)."
+    },
+    "sparsity_mean": 114.32553191489362,
+    "sparsity_median": 113.0,
+    "n_features": 447,
+    "tau": 0.12915124237537384,
+    "anomaly_trigger": false,
+    "pcs": 125,
+    "audit_records": 137
+  },
+  "ai4i": {
+    "local": {
+      "lot": 7083,
+      "action": "INSPECT",
+      "risk": 0.9970186948776245,
+      "uncertainty": 0.0008274573483504355,
+      "drivers": [
+        {
+          "feature": "Power",
+          "shap": 2.5565783977508545,
+          "z": 2.6948548804124606,
+          "effect": "raises",
+          "level": "high"
+        },
+        {
+          "feature": "ToolWear",
+          "shap": 1.7685468196868896,
+          "z": 1.5734238100023465,
+          "effect": "raises",
+          "level": "high"
+        },
+        {
+          "feature": "Torque",
+          "shap": 0.7348395586013794,
+          "z": 2.180155095691362,
+          "effect": "raises",
+          "level": "high"
+        },
+        {
+          "feature": "MON_T2",
+          "shap": 0.3909829556941986,
+          "z": 0.425395835506861,
+          "effect": "raises",
+          "level": "high"
+        },
+        {
+          "feature": "MON_SPE",
+          "shap": 0.2962552011013031,
+          "z": 0.4677824085914195,
+          "effect": "raises",
+          "level": "high"
+        }
+      ],
+      "text": "Lot 7083: action INSPECT. Estimated defect risk 1.00 (+/- 0.00). Main drivers: Power is high (z=+2.7) and raises risk (+2.56 log-odds); ToolWear is high (z=+1.6) and raises risk (+1.77 log-odds); Torque is high (z=+2.2) and raises risk (+0.73 log-odds); MON_T2 is high (z=+0.4) and raises risk (+0.39 log-odds); MON_SPE is high (z=+0.5) and raises risk (+0.30 log-odds)."
+    },
+    "sparsity_mean": 6.404,
+    "sparsity_median": 6.0,
+    "n_features": 13,
+    "tau": 0.5035244926810276,
+    "anomaly_trigger": false,
+    "pcs": 5,
+    "audit_records": 159
+  }
+}
